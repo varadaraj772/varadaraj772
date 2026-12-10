@@ -1,51 +1,56 @@
 <h1 align="center">Varadaraj</h1>
-<h3 align="center">I build what I want. Occasionally it escapes.</h3>
+<h3 align="center">Building things because.....I can't leave ideas alone 😌</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=varadaraj772&label=Profile%20views&color=0e75b6&style=flat" alt="varadaraj772" /> </p>
 
+PyTorch, MLX, TensorFlow, Hugging Face, Transformers, LoRA, QLoRA, PEFT, RAG, embeddings, MCP, evals, Python, FastAPI, Node, PostgreSQL, MongoDB, Redis, React, React Native, Next.js, TypeScript, Swift, SwiftUI, Kotlin, Docker, Jenkins, GitHub Actions, Cloudflare, Linux, GCP, Vercel, SEO, AEO, LLMO... and probably a few things I've already forgotten.
 
-🫢 Nobody actually wants a stack this big, but in the AI era you either learn everything from LoRA adapters to AEO or spend all day waiting on someone else and be ready to be called unproductive.
+🫢 Nobody actually wants a stack this big, but apparently in the AI era you're expected to know everything from LoRA fine-tuning to mobile apps, full-stack development to cloud infrastructure, and SEO to AEO. Otherwise, you're waiting on someone else and still getting called unproductive.
 
-PyTorch, MLX, TensorFlow, Hugging Face, Transformers, sentence-transformers, LoRA, QLoRA, PEFT, RAG, embeddings, Qdrant, pgvector, Pinecone, LangChain, LangGraph, LlamaIndex, MCP, evals, Python, FastAPI, SQLAlchemy, Alembic, Pydantic, Node, Fastify, Express, Prisma, Drizzle, Zod, PostgreSQL, MongoDB, Redis, SQL Server, Supabase, Firebase, React, React Native, Expo, Next.js, TypeScript, Redux, Zustand, TanStack Query, Tailwind, Vite, Framer Motion, GSAP, Sharp, Flutter, Dart, Swift, SwiftUI, Kotlin, Figma, Docker, Jenkins, GitHub Actions, Nginx reverse proxy, Cloudflare Workers, Wrangler, Linux, GCP, Vercel, Cloudinary, Sanity, Stripe, Razorpay, Dodo Payments, Git, Vitest, Jest, Tailscale, SEO, AEO, LLMO.........and probably some more
+**If you read all of that, thank you. I'm equally concerned and impressed.**
 
-If you read all of that, thank you, and also why.
+I spend a questionable amount of time researching things, going down rabbit holes, questioning how things work, and exploring ideas that probably didn't need this much attention. I like looking beyond the obvious approach, experimenting with different ways to solve problems, and occasionally building something just to see if it can be done better.
 
-I run opencode, cline, claude-code, codex, and antigravity on a daily basis. Half are bloated IDE extensions and the other half are vendor-locked cages, except opencode, which lives in the terminal, stays out of my way, and lets me wire up whatever model I want without begging a proprietary wrapper for permission.
+I throw DeepSeek, GLM, Hy, Sonnet, GPT-Luna, and Gemini-Hydrogen at different problems, switch between them more often than I'd like to admit, and occasionally watch them produce something so confidently wrong that I start questioning the entire field.
 
-Behind the scenes, they run on deepseek glm hy sonnet gpt-luna gemini-hydrogen. Mostly I just sit there watching them burn tokens and generate absurd nonsense code that I could have written myself for free.
+Astra and Fable are better than everything above. They also cost over 100x what "Chinese open-source" models like DeepSeek and GLM cost. You know, the ones everyone loves to sideline and write think-pieces about until they check their own API bill.
 
-astra and fable are better than everything above. They also cost over 100x what "Chinese open source" models like deepseek and glm cost. You know, the ones everyone loves to sideline and write think-pieces about until they check their own API bill. I did the math. Turns out the cheapest and smartest model I have access to is still my own brain, so I think a bit more and pay a bit less.
+**Turns out my cheapest and smartest model is still my own brain. Think more, pay less.**
 
-Normal people maintain Snapstreaks. I maintain GitHub streaks. Mostly because I am chronically online on X and Reddit watching cracked 19-year-olds ship absurd things in a weekend, getting weirdly inspired, immediately spiraling into mild existential dread about my own skill issues, and dissociating on Instagram Reels for twenty minutes before opening the terminal again.
+Normal people maintain Snapstreaks. I maintain GitHub streaks. Mostly because I'm chronically online on X and Reddit, watching cracked 19-year-olds ship absurd things over a weekend. I get weirdly inspired, spiral into mild existential dread about my own skill issues, spend twenty minutes dissociating on Instagram Reels, and eventually open the terminal again. It's a system. A deeply questionable one, but a system.
 
-- 🌐 [varada.me](https://varada.me) - my site. What stays up or gets deleted entirely depends on my mood that week.
+- 🌐 [varada.me](https://varada.me) - My website. A rather incomplete record of what I've built. Plenty of private projects, client work, and things I haven't bothered adding yet. So don't mind the occasional broken or outdated page.
 - ✍️ [medium.com/@varadaraj277](https://medium.com/@varadaraj277) - used to write regularly for a few dollars. Now I only post when I have free time or something I badly want to get off my chest.
-- 📬 [contact@varada.me](mailto:contact@varada.me) - I actually read this.
-- 📷 [pix.varada.me](https://pix.varada.me) - proof I occasionally go outside and touch grass.
+- 📬 [create@varada.me](mailto:create@varada.me) - I actually read this.
+- 📷 [pix.varada.me](https://pix.varada.me) -proof I occasionally step away from the terminal and point a camera at something other than a screen.
 
 
 <h3 align="left">Find me:</h3>
 <div align="left"> <a href="https://www.linkedin.com/in/varada-raj/" target="_blank"> <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=varad-raj&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  /> </a> <a href="https://medium.com/@varadaraj277" target="_blank"> <img src="https://img.shields.io/static/v1?message=Medium&logo=medium&label=@varadaraj277&color=12100E&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="medium logo"  /> </a> <a href="https://www.instagram.com/varadapix/" target="_blank"> <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=varadapix&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  /> </a> </div>
 <hr>
-<h3 align="left">What ends up on here:</h3>
+### What ends up on here:
 
-I build constantly. Most of it rots quietly on my laptops, and half of what actually made it here probably looks silly or like a massive waste of time. Either way, these are the open-source byproducts that survived. Fork them, gut them, slap your name on them, I really do not care.
+I build constantly. Most of it rots quietly on my laptops, and half of what actually makes it here probably looks silly or like a massive waste of time. Some of it is research, some of it is me getting annoyed at a problem that probably didn't need solving, and some of it is just me refusing to use an existing tool. Either way, these are the open-source byproducts that survived. Fork them, gut them, slap your name on them, I really do not care.
 
-- **neuron-subspace** - cut open four instruction models with frozen weights, forward hooks, and 100 matched pairs to see where refusal actually hides. My very first research paper, so I have no idea if it is actually good, currently sitting under review at JMLR while Reviewer decides my fate. → [repo](https://github.com/varadaraj772/neuron-subspace) · [paper](https://github.com/varadaraj772/neuron-subspace/blob/main/paper/main.pdf)
+- **[neuron-subspace](https://github.com/varadaraj772/neuron-subspace)** - cut open four instruction models with frozen weights, forward hooks, and matched harmful/benign prompts to investigate where refusal actually lives. My first research paper, currently under review at JMLR. Now I wait for reviewers to decide whether I cooked or need to go back to the kitchen. → [paper](https://github.com/varadaraj772/neuron-subspace/blob/main/paper/main.pdf)
 
-- **engram-lm** - shoving memory straight into the model weights via LoRA cartridges on a Mac instead of babysitting yet another vector DB. Comes with an MCP server. → [repo](https://github.com/varadaraj772/engram-lm)
+- **[toolpath-eval](https://github.com/varadaraj772/toolpath-eval)** - because apparently getting an LLM to call the right tool, with the right arguments, in the right order, without entering an infinite loop is still an unsolved problem. A deterministic regression harness for tool-calling agents, with offline scenarios and no paid API keys required. → [repo](https://github.com/varadaraj772/toolpath-eval)
 
-- **Aether** - Spotlight, if Spotlight actually understood you. Fully offline, never leaves your Mac. → [aether.varada.me](https://aether.varada.me)
+- **[ast-squeeze-mcp](https://github.com/varadaraj772/ast-squeeze-mcp)** - feeding coding agents the entire codebase and hoping they find the relevant function is certainly one approach. This one uses AST parsing, symbol indexing, and import resolution to give them the code they actually need. Less context, less noise, hopefully fewer hallucinated edits. → [repo](https://github.com/varadaraj772/ast-squeeze-mcp)
 
-- **unslop-ui-blueprint** - an agent skill that physically stops your LLM from generating the exact same purple-gradient SaaS card as everyone else on X. → [repo](https://github.com/varadaraj772/unslop-ui-blueprint)
+- **[engram-lm](https://github.com/varadaraj772/engram-lm)** - local-first retrieval and grounded Q&A for codebases and technical documents. Lexical search, optional semantic retrieval, AST-aware resolution, and citations. Comes with a CLI, HTTP API, and MCP server, because apparently one interface is never enough. → [repo](https://github.com/varadaraj772/engram-lm)
 
-- **convert-everything** - 1,500 unit conversions across 13 categories, zero dependencies, 156 KB - mostly so I never have to install a dependency tree just to convert km to miles. → [npm](https://www.npmjs.com/package/convert-everything)
+- **[aether](https://github.com/varadaraj772/aether)** - Spotlight, if Spotlight actually understood what you were looking for. Local semantic search for macOS, fully offline. Your files stay on your Mac, where they belong. → [website](https://aether.varada.me)
 
-- **muto** - taught Android to realize when it is lying flat on a table and behave accordingly. Pure Kotlin, zero tracking, zero bloat. → [repo](https://github.com/varadaraj772/muto)
+- **[unslop-ui-blueprint](https://github.com/varadaraj772/unslop-ui-blueprint)** - an agent skill that tries to stop your LLM from generating the exact same purple-gradient SaaS dashboard as everyone else on X. Apparently, telling AI to "make it look good" wasn't a sufficiently detailed design system. → [repo](https://github.com/varadaraj772/unslop-ui-blueprint)
 
-- **real-time-currency-converter** - 195 currencies backed by two providers, so when one inevitably dies, the other covers for it. → [npm](https://www.npmjs.com/package/real-time-currency-converter)
+- **[convert-everything](https://www.npmjs.com/package/convert-everything)** - 1,500 unit conversions across 13 categories, zero dependencies, 156 KB. Mostly so I never have to install an entire dependency tree just to convert kilometres to miles. → [npm](https://www.npmjs.com/package/convert-everything)
 
-- **JF** - a fast JSON formatter and validator without banner ads, popups, or telemetry. Truly revolutionary stuff. → [jsonformatter.varada.me](https://jsonformatter.varada.me)
+- **[Muto](https://github.com/varadaraj772/muto)** - taught Android to realise when it's lying flat on a table and behave accordingly. Pure Kotlin, zero tracking, zero bloat. Your phone has enough things spying on it already. → [repo](https://github.com/varadaraj772/muto)
+
+- **[real-time-currency-converter](https://www.npmjs.com/package/real-time-currency-converter)** - 195 currencies backed by two providers, so when one inevitably goes on vacation, the other picks up the shift. → [npm](https://www.npmjs.com/package/real-time-currency-converter)
+
+- **JF** - a fast JSON formatter and validator without banner ads, popups, or telemetry. Truly revolutionary stuff. The bar is apparently underground. → [website](https://jsonformatter.varada.me)
 
 As for the private repos: some of them are my actual products, and their links are not going in a README. Ask if you really want to know. The rest never see daylight anyway, though [the graph knows](https://github.com/varadaraj772).
 <hr>
