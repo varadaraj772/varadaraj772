@@ -28,17 +28,22 @@ Normal people maintain Snapstreaks. I maintain GitHub streaks. Mostly because I'
 <h3 align="left">Find me:</h3>
 <div align="left"> <a href="https://www.linkedin.com/in/varada-raj/" target="_blank"> <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=varad-raj&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  /> </a> <a href="https://medium.com/@varadaraj277" target="_blank"> <img src="https://img.shields.io/static/v1?message=Medium&logo=medium&label=@varadaraj277&color=12100E&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="medium logo"  /> </a> <a href="https://www.instagram.com/varadapix/" target="_blank"> <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=varadapix&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  /> </a> </div>
 <hr>
-### What ends up on here:
+
+<h3 align="left">Sooooo what ends up on here</h3>
 
 I build constantly. Most of it rots quietly on my laptops, and half of what actually makes it here probably looks silly or like a massive waste of time. Some of it is research, some of it is me getting annoyed at a problem that probably didn't need solving, and some of it is just me refusing to use an existing tool. Either way, these are the open-source byproducts that survived. Fork them, gut them, slap your name on them, I really do not care.
 
 - **[neuron-subspace](https://github.com/varadaraj772/neuron-subspace)** - cut open four instruction models with frozen weights, forward hooks, and matched harmful/benign prompts to investigate where refusal actually lives. My first research paper, currently under review at JMLR. Now I wait for reviewers to decide whether I cooked or need to go back to the kitchen. → [paper](https://github.com/varadaraj772/neuron-subspace/blob/main/paper/main.pdf)
 
-- **[toolpath-eval](https://github.com/varadaraj772/toolpath-eval)** - because apparently getting an LLM to call the right tool, with the right arguments, in the right order, without entering an infinite loop is still an unsolved problem. A deterministic regression harness for tool-calling agents, with offline scenarios and no paid API keys required. → [repo](https://github.com/varadaraj772/toolpath-eval)
+- **[drydock](https://github.com/varadaraj772/drydock)** - a self-hosted PaaS in one Go binary. Blue/green deploys, Caddy routing, SQLite, encrypted secrets, automatic crash rollback, and an MCP server for deployments. Measured at ~17.5 MiB idle RSS with 0 OOM kills on a 955 MiB VPS, and tested with 300+ Go tests under the race detector. → [website](https://drydock.varada.me) · [repo](https://github.com/varadaraj772/drydock)
 
-- **[ast-squeeze-mcp](https://github.com/varadaraj772/ast-squeeze-mcp)** - feeding coding agents the entire codebase and hoping they find the relevant function is certainly one approach. This one uses AST parsing, symbol indexing, and import resolution to give them the code they actually need. Less context, less noise, hopefully fewer hallucinated edits. → [repo](https://github.com/varadaraj772/ast-squeeze-mcp)
+- **[ast-squeeze-mcp](https://github.com/varadaraj772/ast-squeeze-mcp)** - feeding coding agents the entire codebase and hoping they find the relevant function is certainly one approach. This one uses AST parsing, symbol indexing, and import resolution to give them the code they actually need. On a 500-query benchmark, Recall@5 went from 0.308 to 0.616 while average returned tokens dropped 75.77%. → [repo](https://github.com/varadaraj772/ast-squeeze-mcp)
 
-- **[engram-lm](https://github.com/varadaraj772/engram-lm)** - local-first retrieval and grounded Q&A for codebases and technical documents. Lexical search, optional semantic retrieval, AST-aware resolution, and citations. Comes with a CLI, HTTP API, and MCP server, because apparently one interface is never enough. → [repo](https://github.com/varadaraj772/engram-lm)
+- **[toolpath-eval](https://github.com/varadaraj772/toolpath-eval)** - because apparently getting an LLM to call the right tool, with the right arguments, in the right order, without entering an infinite loop is still an unsolved problem. A deterministic regression harness for tool-calling agents, with offline scenarios and no paid API keys required. 180 tests, 91% coverage, and a fault-injection benchmark that drops 15/15 passing scenarios to 9/15. → [repo](https://github.com/varadaraj772/toolpath-eval)
+
+- **[engram-lm](https://github.com/varadaraj772/engram-lm)** - local-first retrieval and grounded Q&A for codebases and technical documents. Lexical search, optional semantic retrieval, AST-aware resolution, and citations. Comes with a CLI, HTTP API, and MCP server, because apparently one interface is never enough. Benchmark on 102 files and 3,003 chunks: 0.925 Recall@5, 0.975 Recall@8 and 3.67 ms mean latency. → [repo](https://github.com/varadaraj772/engram-lm)
+
+- **[pixoshot](https://github.com/varadaraj772/pixoshot)** - an open-source AI product-photo studio that turns raw product shots into marketplace-ready images. Bring your own keys for Gemini, OpenAI, FLUX and other providers, with presets, masking, SVG layers and compliance checks. Landing page scores 100/100/100/100 on Lighthouse with 0.9s LCP and 0 CLS. → [website](https://pixoshot.vercel.app) · [repo](https://github.com/varadaraj772/pixoshot)
 
 - **[aether](https://github.com/varadaraj772/aether)** - Spotlight, if Spotlight actually understood what you were looking for. Local semantic search for macOS, fully offline. Your files stay on your Mac, where they belong. → [website](https://aether.varada.me)
 
@@ -52,7 +57,7 @@ I build constantly. Most of it rots quietly on my laptops, and half of what actu
 
 - **JF** - a fast JSON formatter and validator without banner ads, popups, or telemetry. Truly revolutionary stuff. The bar is apparently underground. → [website](https://jsonformatter.varada.me)
 
-As for the private repos: some of them are my actual products, and their links are not going in a README. Ask if you really want to know. The rest never see daylight anyway, though [the graph knows](https://github.com/varadaraj772).
+As for the private repos: some of them are my actual products, including OrboMind (AI bot teams workspace) and Vamshio (family and community platforms), and their links are not going in a README. Ask if you really want to know....... The rest never see daylight anyway, though [the graph knows](https://github.com/varadaraj772).
 <hr>
 <h3 align="left">Yes, you just read half of these above. These icons are a year old, but they look good so they stay:</h3>
 <div align="center">
