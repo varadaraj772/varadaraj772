@@ -118,10 +118,10 @@ As for the private repos: some of them are my actual products, including OrboMin
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [My MCP Server Cut Code-Retrieval Tokens by 76% But In Real Agent Runs, Total Tokens Fell Only 1.86%.](https://pub.towardsai.net/my-mcp-server-cut-code-retrieval-tokens-by-76-but-in-real-agent-runs-total-tokens-fell-only-1-86-9e4c89c43e6d?source=rss-1ac1c6d597f6------2)
 - [I Built a Lightweight Self-Hosted PaaS in Go That Idles at ~17.5 MiB RAM](https://medium.com/@varadaraj277/i-built-a-lightweight-self-hosted-paas-in-go-that-idles-at-17-5-mib-ram-af52ad4a8370?source=rss-1ac1c6d597f6------2)
 - [Claude Is Smart... But Today It Became Scarily Smart](https://medium.com/@varadaraj277/claude-is-smart-but-today-it-became-scarily-smart-6755717bf8d6?source=rss-1ac1c6d597f6------2)
 - [Claude isn’t necessarily smarter than chatgpt. So why do people think it is?](https://medium.com/codetodeploy/claude-isnt-necessarily-smarter-than-chatgpt-so-why-do-people-think-it-is-842dffffd26e?source=rss-1ac1c6d597f6------2)
-- [Why Are Sam Altman, Dario Amodei and Elon Musk Suddenly Saying AI Should Slow Down?](https://blog.stackademic.com/why-are-sam-altman-dario-amodei-and-elon-musk-suddenly-saying-ai-should-slow-down-ec2f02456f63?source=rss-1ac1c6d597f6------2)
 <!-- BLOG-POST-LIST:END -->
 <div align="center" style="width: 100%">
   <a target="_blank" href="https://github-readme-medium-recent-article.vercel.app/medium/@@varadaraj277/0">
