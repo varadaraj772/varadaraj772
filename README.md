@@ -110,7 +110,7 @@ As for the private repos: some of them are my actual products, including OrboMin
 <hr>
 <div align="center" style="display: flex; align-items: center; justify-content: center; gap: 20px;">
   <img height="193" style="border-radius:5px;" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZGFodWN3NHU3c3cwZmF5dnR0Z2J6d2hlNXhiaWRtNmkwNXlmYmt2MiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/JIX9t2j0ZTN9S/giphy.gif" />
-  <img height="200" src="https://github-readme-streak-stats.herokuapp.com/?user=varadaraj772" />
+  <img height="200" src="https://github-readme-streak-stats.herokuapp.com/?user=varadaraj772&v=2" />
   
 </div>
 
